@@ -31,6 +31,8 @@ updates:
       - dependency-name: "typescript"
       - dependency-name: "eslint-config-expo"
       # Pinned majors (see README "Repository-Specific Version Pins").
+      - dependency-name: "@babel/core"
+        update-types: ["version-update:semver-major"]
       - dependency-name: "tailwindcss"
         update-types: ["version-update:semver-major"]
       - dependency-name: "eslint"
