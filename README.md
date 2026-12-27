@@ -102,6 +102,7 @@ After upgrading packages, the command `pnpm expo install --check` should be exec
 
 Separately, this repository pins specific versions of key packages due to unique tool and plugin compatibility constraints:
 
+- **Babel Core (`^7.29.0`)**: Pinned to version 7 because Expo SDK 57 (`babel-preset-expo`) and `react-native-worklets` require Babel 7 presets/plugins. Upgrading to Babel 8 fails `expo install --check` and Metro bundling.
 - **Tailwind CSS (`^3.4.0`)**: Pinned to version 3 because **NativeWind v4** does not yet support Tailwind CSS v4. Upgrading to Tailwind v4 will break compilation.
 - **ESLint (`^9.21.0`)**: Pinned to version 9 because ESLint v10 causes configuration and plugin crashes (such as `TypeError: contextOrFilename.getFilename is not a function`).
 
